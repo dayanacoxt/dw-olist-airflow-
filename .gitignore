@@ -1,0 +1,18 @@
+# Se ignora todo y se permite solo el código, la documentación y las muestras.
+# Así no se suben contraseñas, airflow.cfg, airflow.db, logs ni entornos virtuales.
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/dags/
+!/docs/
+!/data/
+
+# De data solo las muestras y el CSV pequeño del DAG de práctica
+/data/*
+!/data/muestras/
+!/data/ventas_2026-10-26.csv
+
+/dags/data/
+__pycache__/
+*.pyc

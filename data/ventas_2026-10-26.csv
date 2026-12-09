@@ -1,0 +1,11 @@
+venta_id,fecha,producto_id,producto,cantidad,precio_unitario
+V001,2026-10-26,P01,Teclado,2,60.00
+V002,2026-10-26,P02,Mouse,3,20.00
+V003,2026-10-26,P03,Audífonos,1,50.00
+V004,2026-10-26,P01,Teclado,3,60.00
+V005,2026-10-26,P02,Mouse,2,20.00
+V006,2026-10-26,P03,Audífonos,2,50.00
+V007,2026-10-26,P01,Teclado,-1,60.00
+V008,2026-10-26,,Producto sin código,1,10.00
+V009,2026-10-26,P02,Mouse,1,20.00
+V010,2026-10-26,P03,Audífonos,0,50.00
